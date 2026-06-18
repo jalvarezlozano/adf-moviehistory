@@ -1,0 +1,15 @@
+{
+	"name": "databricks-course-with-adfv2",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "westus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ab22603c-c148-4ce9-b1aa-e027684b389b",
+		"tenantId": "3130bda3-f76e-448b-90c0-2e23a4080e36"
+	}
+}
